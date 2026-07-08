@@ -227,7 +227,7 @@ function Hero() {
               href="#contact"
               className="inline-flex items-center gap-2 rounded-full bg-promo px-6 py-3.5 text-base font-bold text-primary-dark shadow-xl transition-transform hover:scale-105"
             >
-              Nhận báo giá ngay
+              Liên hệ ngay
               <ChevronRight className="h-4 w-4" />
             </a>
             <a
@@ -438,7 +438,7 @@ function BikeCard({ bike }: { bike: Bike }) {
             href="#contact"
             className="flex-1 rounded-full bg-brand-gradient px-4 py-2.5 text-center text-sm font-bold text-white transition-transform hover:scale-[1.02]"
           >
-            Nhận báo giá
+            Liên hệ ngay
           </a>
           <a
             href={`tel:${HOTLINE.replace(/\s/g, "")}`}
@@ -810,7 +810,6 @@ function ContactSection() {
           <div className="mt-6 overflow-hidden rounded-2xl border border-white/20">
             {/* Google Maps placeholder */}
             <div className="flex aspect-[16/9] items-center justify-center bg-white/10 text-sm text-white/70">
-              <MapPin className="mr-2 h-5 w-5" />
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.3049090078516!2d106.6407862!3d10.7879428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3175298c497275c5%3A0x3bd4d7373222452!2zU2hvd3Jvb20gWE3EkCBWaW5GYXN0IEdp4bqjaSBQaMOhcCBWaeG7h3QgVMOibiBQaMO6!5e0!3m2!1svi!2sus!4v1783533989810!5m2!1svi!2sus"
                 width="600"
@@ -1022,7 +1021,7 @@ function ContactForm() {
       <button
         type="submit"
         disabled={loading}
-        className="mt-5 w-full rounded-full bg-brand-gradient px-6 py-4 text-base font-black text-white shadow-brand transition-transform hover:scale-[1.02] disabled:opacity-70"
+        className="mt-5 w-full rounded-full bg-brand-gradient px-6 py-4 text-base font-black text-white shadow-brand transition-transform hover:scale-[1.02] disabled:opacity-70 cursor-pointer"
       >
         {loading ? "Đang gửi..." : "Gửi thông tin ngay →"}
       </button>
@@ -1137,7 +1136,11 @@ function Footer() {
           <div>
             <h4 className="text-sm font-black uppercase tracking-wider text-white">Kết nối</h4>
             <div className="mt-4 flex gap-3">
-              <SocialLink icon={Facebook} href="#" label="Facebook" />
+              <SocialLink
+                icon={Facebook}
+                href="https://www.facebook.com/vinfastgiaiphapviet11"
+                label="Facebook"
+              />
               <SocialLink icon={Youtube} href="#" label="Youtube" />
               <SocialLink icon={MessageCircle} href="#" label="Zalo" />
             </div>
@@ -1145,12 +1148,16 @@ function Footer() {
               href="#contact"
               className="mt-6 inline-flex items-center gap-2 rounded-full bg-eco-gradient px-5 py-2.5 text-sm font-bold text-white shadow-eco"
             >
-              Nhận báo giá <ChevronRight className="h-4 w-4" />
+              Liên hệ ngay <ChevronRight className="h-4 w-4" />
             </a>
           </div>
         </div>
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/50">
-          © {new Date().getFullYear()} VinFast Giải Pháp Việt Tân Phú. All rights reserved.
+          © {new Date().getFullYear()} VinFast Giải Pháp Việt Tân Phú. All rights reserved by
+          <a className="hover:text-white" href="https://github.com/DangK3/VF-GPV-TanPhu">
+            {" "}
+            DangK3.
+          </a>
         </div>
       </div>
     </footer>
